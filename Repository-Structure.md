@@ -9,8 +9,8 @@ This document explains the repository file structure of the v22-geckos-team-03 p
 4. The models' directory will contain the files handling the models logic of the backend
 5. The routes directory will contain the files managing the logic of the route of the backend
 6. The images directory contains any images used by admin or backend files
-7. The front end will be nested within a subdirectory of the root directory. The node js backend will do double duty by launching the front end and handling API calls.
-7. More directories will be added as the project grows.
+7. The front end will be nested within a subdirectory of the root directory. The node js backend will do double duty by launching the front end and handling API calls. For the sake of consistency, the front end subdirectory should be named 'client.'
+8. More directories will be added as the project grows.
   
 
 
