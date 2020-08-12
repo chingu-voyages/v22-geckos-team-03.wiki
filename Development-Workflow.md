@@ -17,7 +17,7 @@ To manage and coordinate multiple pull requests the team will use three types of
     - For each pull request into either the development branch or master branch the code must be tested adequately before merging to prevent corrupting the code base.
     - Once a group of features is ready to be promoted to production, a pull request into the master branch from the development branch should be made.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3058ef9d-21b4-4dad-a7cc-7f2599efbff1/GitWorkflow.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3058ef9d-21b4-4dad-a7cc-7f2599efbff1/GitWorkflow.png)
+![https://www.dropbox.com/s/rddk82p9wyavbaq/GitWorkflow.png?dl=0](https://www.dropbox.com/s/rddk82p9wyavbaq/GitWorkflow.png?raw=1)
 
 # Tech Stack
 
