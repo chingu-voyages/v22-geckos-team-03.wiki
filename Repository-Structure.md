@@ -1,5 +1,7 @@
  # Repository Structure
 
+This document explains the repository file structure of the v22-geckos-team-03 project. The project will be a full-stack application using a node.js backend with express, mongoose, and socket.io, and a Svelte and sapper front end.
+
 ## The repository's current structure is as follows: 
 1. The root directory will contain admin files such as README.md, License.md, and git files. It will also provide essential system files for launching the app.
 2. As of now, the main subdirectories are as follows: controllers, models, routes, and images.
